@@ -22,6 +22,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="bn"
+      translate="no"
       data-theme="light"
       className={`${hindSiliguri.className}  h-full antialiased`}
     >
