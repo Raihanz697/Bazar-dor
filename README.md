@@ -2,7 +2,7 @@
 
 A responsive, real-time daily commodity price tracking web application for Bangladesh, built with **Next.js (App Router)**, **Tailwind CSS (DaisyUI)**, **BetterAuth**, and **MongoDB Atlas**.
 
-🌐 **Live Site:** [https://bazar-dor-one-mauve.vercel.app](https://bazar-dor-one-mauve.vercel.app/)
+🌐 **Live Site:** [https://bazar-dor-raihanz.vercel.app/](https://bazar-dor-raihanz.vercel.app/)
 
 ---
 
