@@ -6,7 +6,9 @@ A responsive, real-time daily commodity price tracking web application for Bangl
 
 ---
 
+
 ## ✨ Key Features
+
 
 - **Real-Time Market Prices:** Displays daily prices of essential commodities in Bangla with automatic percentage change indicators (increase, decrease, or unchanged).
 - **Category Browsing & Price Sorting:** Browse products by category with active navigation highlighting and sort items by price (Low to High / High to Low).
